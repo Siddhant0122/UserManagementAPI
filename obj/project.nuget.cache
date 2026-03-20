@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "89htG43uYdA=",
+  "success": true,
+  "projectFilePath": "/Users/siddhantchavan/Downloads/User_Management_Api/UserManagementAPI/UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "/Users/siddhantchavan/.nuget/packages/microsoft.aspnetcore.openapi/10.0.3/microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "/Users/siddhantchavan/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
